@@ -1,0 +1,41 @@
+
+/* configuracoes gerais da pagina */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* configuracoes do documento */
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+}
+
+/* configuracoes do body */
+body {
+  min-width: 320px;
+  font-family: Arial, sans-serif;
+}
+
+/* elemento principal do react */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* remove margens padrao dos paragrafos */
+p {
+  margin: 0;
+}
+
+/* configuracoes dos botoes */
+button {
+  font-family: inherit;
+}
+
+/* configuracoes dos inputs */
+input {
+  font-family: inherit;
+}

@@ -1,0 +1,188 @@
+
+/* configura o container principal */
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #101827, #1e3a5f);
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* titulo principal */
+.container h1 {
+  color: #ffcb05;
+  font-size: 38px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* texto abaixo do titulo */
+.subtitulo {
+  color: #cbd5e1;
+  margin-bottom: 30px;
+}
+
+/* area de pesquisa */
+.area-busca {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 500px;
+}
+
+/* campo de texto */
+.area-busca input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+/* botoes */
+.area-busca button,
+.area-aleatorio button {
+  padding: 14px 20px;
+  background-color: #ffcb05;
+  color: #222;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* efeito ao passar o mouse */
+.area-busca button:hover,
+.area-aleatorio button:hover {
+  background-color: #e6b800;
+  transform: translateY(-2px);
+}
+
+/* area do botao aleatorio */
+.area-aleatorio {
+  margin-top: 15px;
+}
+
+/* botao aleatorio */
+.area-aleatorio button {
+  background-color: transparent;
+  color: #ffcb05;
+  border: 1px solid #ffcb05;
+}
+
+/* mensagem de carregamento */
+.carregando {
+  margin-top: 30px;
+  color: #ffcb05;
+  font-weight: bold;
+}
+
+/* mensagem de erro */
+.erro {
+  margin-top: 30px;
+  color: #ff7777;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* cartao do pokemon */
+.cartao-pokemon {
+  width: 100%;
+  max-width: 350px;
+  margin-top: 35px;
+  padding: 25px;
+  background-color: white;
+  color: #222;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* numero da pokedex */
+.numero {
+  color: #888;
+  font-weight: bold;
+}
+
+/* imagem do pokemon */
+.cartao-pokemon img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+}
+
+/* nome do pokemon */
+.cartao-pokemon h2 {
+  font-size: 28px;
+  text-transform: capitalize;
+  margin: 10px 0 20px;
+}
+
+/* area dos tipos */
+.tipos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* etiquetas dos tipos */
+.tipos span {
+  background-color: #ffcb05;
+  padding: 7px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+/* informacoes de altura e peso */
+.informacoes {
+  display: flex;
+  justify-content: space-around;
+  background-color: #f1f1f1;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.informacoes strong {
+  font-size: 14px;
+}
+
+.informacoes p {
+  margin-top: 5px;
+}
+
+/* adaptacao para celulares */
+@media (max-width: 500px) {
+
+  .container {
+    padding: 30px 15px;
+  }
+
+  .container h1 {
+    font-size: 30px;
+  }
+
+  .area-busca {
+    flex-direction: column;
+  }
+
+  .area-busca input,
+  .area-busca button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .cartao-pokemon {
+    max-width: 100%;
+  }
+
+}
